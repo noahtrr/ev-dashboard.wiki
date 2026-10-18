@@ -33,4 +33,5 @@
     apps/web/            SvelteKit app
     docker/              Dockerfile, s6 services, Caddyfile
     docs/wiki/           source of this wiki
+    deploy/              automatic updater (systemd)
     .github/workflows/   CI, CodeQL, release, wiki
