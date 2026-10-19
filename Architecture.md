@@ -8,8 +8,8 @@
                    SvelteKit app (Node 22, adapter-node)
                    ├─ UI (Svelte 5, MapLibre + OpenStreetMap)
                    ├─ Auth (Better Auth: email+password, passkey, GitHub, Google, OIDC)
-                   ├─ Vehicle data provider modules                                     planned
-                   ├─ Poller (background fetching)                                      planned
+                   ├─ Vehicle data provider modules (connect-query)
+                   ├─ Poller (background fetching, snapshots)
                    └─ Drizzle ORM ──► SQLite (node:sqlite, volume /data)
 
 ## Container
@@ -33,6 +33,7 @@
 ## Modularity
 
 *   **Provider modules** wrap a vehicle data provider behind the `VehicleProvider` interface (`authorizeUrl`, `exchangeCode`, `refresh`, `listVehicles`, `fetchSnapshot`). More providers can be added without touching the core.
+    The first module, `connect-query`, lives in `apps/web/src/lib/server/providers/`. Connections (one per consent, tokens encrypted) and the in-process poller are in `apps/web/src/lib/server/vehicles/`; every fetch is stored in the `snapshot` table as normalized values; raw responses only when they changed since the previous fetch.
 *   **UI modules** (map, range, charging, trips …) are self-contained cards with the same structure and can be shown or hidden.
 
 ## Repository
