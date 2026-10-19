@@ -4,6 +4,7 @@
 
 *   [Installation](Installation)
 *   [Konfiguration](Konfiguration)
+*   [Deployment](Deployment)
 *   [Architektur](Architektur)
 *   [Design-Philosophie](Design-Philosophie)
 *   [Fahrzeugdaten](Fahrzeugdaten)
@@ -14,6 +15,7 @@
 
 *   [Installation](Installation-EN)
 *   [Configuration](Configuration)
+*   [Deployment](Deployment-EN)
 *   [Architecture](Architecture)
 *   [Design philosophy](Design-Philosophy)
 *   [Vehicle data](Vehicle-Data)
