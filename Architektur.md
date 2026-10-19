@@ -33,5 +33,5 @@
     apps/web/            SvelteKit-App
     docker/              Dockerfile, s6-Dienste, Caddyfile
     docs/wiki/           Quelle dieses Wikis
-    deploy/              automatischer Updater (systemd)
+    deploy/              Updater (systemd-Timer) und SSH-Deploy-Ziel
     .github/workflows/   CI, CodeQL, Release, Wiki
