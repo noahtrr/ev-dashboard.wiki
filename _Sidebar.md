@@ -9,6 +9,7 @@
 *   [Design-Philosophie](Design-Philosophie)
 *   [Fahrzeugdaten](Fahrzeugdaten)
 *   [App](App)
+*   [Datensicherung](Datensicherung)
 *   [Sicherheit und CI](Sicherheit-und-CI)
 *   [Entwicklung](Entwicklung)
 
@@ -21,5 +22,6 @@
 *   [Design philosophy](Design-Philosophy)
 *   [Vehicle data](Vehicle-Data)
 *   [App](App-EN)
+*   [Backup](Backup)
 *   [Security and CI](Security-and-CI)
 *   [Development](Development)
